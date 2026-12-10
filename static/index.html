@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMC Intake Guardrail</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top-bar">
+      <h1>DMC Intake Guardrail</h1>
+      <button id="refresh-btn" type="button">Refresh Queue</button>
+    </header>
+
+    <section class="card">
+      <h2>Simulate Incoming RFP</h2>
+      <form id="intake-form">
+        <label>
+          Inquiry ID
+          <input id="inquiry-id" type="text" value="RFP-201" required />
+        </label>
+        <label>
+          Channel
+          <select id="channel">
+            <option value="email">email</option>
+            <option value="whatsapp">whatsapp</option>
+            <option value="web_form">web_form</option>
+          </select>
+        </label>
+        <label>
+          Raw Inquiry Text
+          <textarea id="raw-text" rows="4" required></textarea>
+        </label>
+        <button type="submit">Run Guardrail</button>
+      </form>
+      <pre id="intake-result" class="result-box"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Review Queue</h2>
+      <div id="queue-list" class="queue-list"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

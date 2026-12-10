@@ -1,0 +1,11 @@
+{
+  "policy_version": "2026.1",
+  "allowed_actions": ["EXTRACT_ONLY", "STAGE_REVIEW"],
+  "forbidden_actions": ["SEND_EMAIL", "MUTATE_LIVE_DB", "APPLY_DISCOUNT"],
+  "min_spend_per_pax_per_night_eur": 350,
+  "vehicles": {
+    "mercedes_v_class": { "max_pax": 7 },
+    "mercedes_sprinter_vip": { "max_pax": 16 }
+  },
+  "required_fields": ["start_date", "nights", "pax", "regions", "budget_eur"]
+}
